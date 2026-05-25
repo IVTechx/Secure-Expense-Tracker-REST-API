@@ -1,0 +1,14 @@
+[
+  {
+    "id": "u_14d71a52-9be5-4b37-9166-9aff47646759",
+    "email": "admin@tracker.com",
+    "password": "$2b$10$ELWFDQTu3feMIet3B8Cpd.jJXDH7Bv.z4Rs11kYcfxi2QoaNzuZB6",
+    "role": "admin"
+  },
+  {
+    "id": "u_a7cdb436-a662-4e12-957b-46e7448f0741",
+    "email": "user@example.com",
+    "password": "$2b$10$SfqVVPhToYRF8jphAoOg7ewahSR3hu68cGXkmPfWsYM0YHcmWvj4C",
+    "role": "user"
+  }
+]
